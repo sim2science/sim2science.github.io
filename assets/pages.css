@@ -221,3 +221,111 @@ article [id] {
 .date-new {
     font-weight: 700;
 }
+
+/* Venue sentence (Program) */
+.venue-line {
+    background: #f0f7ff;
+    border-left: 4px solid #2563eb;
+    border-radius: 4px;
+    padding: 12px 16px;
+    margin: 20px 0;
+}
+
+/* Schedule extras */
+.schedule-wrap {
+    overflow-x: auto;
+}
+.schedule-table td a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: #93c5fd;
+    text-underline-offset: 3px;
+}
+.schedule-table td a:hover {
+    text-decoration-color: #2563eb;
+}
+.schedule-table .talk-title {
+    display: block;
+    font-style: italic;
+    margin-top: 2px;
+}
+.schedule-table tr.break-row td {
+    color: #94a3b8;
+}
+.schedule-table tr.break-row td:first-child {
+    color: #94a3b8;
+}
+.schedule-table tr.poster-row {
+    background: #ecfdf5;
+}
+.schedule-table tr.poster-row:hover {
+    background: #d1fae5;
+}
+.room-tag {
+    display: inline-block;
+    font-size: 0.8em;
+    font-weight: 600;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+    white-space: nowrap;
+    margin-left: 4px;
+}
+.poster-row .room-tag {
+    border-color: #10b981;
+    color: #047857;
+}
+
+/* Invited speaker cards (Program) */
+.speaker {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    padding: 20px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+.speaker > a {
+    flex: 0 0 120px;
+}
+.speaker img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+.speaker-body h3 {
+    margin: 4px 0 2px;
+}
+.speaker-body h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+.speaker-body h3 a:hover {
+    text-decoration: underline;
+}
+.speaker-body .affiliation {
+    color: #64748b;
+    margin: 0 0 8px;
+}
+.speaker-body .talk-title {
+    font-style: italic;
+    font-weight: 600;
+    margin: 8px 0;
+}
+
+@media only screen and (max-width: 600px) {
+    .schedule-table th,
+    .schedule-table td {
+        padding: 10px 8px;
+    }
+    .schedule-table td:first-child {
+        white-space: normal;
+    }
+    .speaker {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
